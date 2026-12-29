@@ -5,7 +5,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_s685l.mk
+    $(LOCAL_DIR)/twrp_s685ln.mk
 
 COMMON_LUNCH_CHOICES := \
     twrp_s685ln-ap2a-eng
